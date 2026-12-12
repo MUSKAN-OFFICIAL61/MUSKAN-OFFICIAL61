@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" width="100%">
@@ -194,4 +194,4 @@ Python · AI · APIs
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" width="100%">
 
 </div>
-```
+
