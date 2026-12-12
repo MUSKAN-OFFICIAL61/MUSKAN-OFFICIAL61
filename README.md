@@ -1,147 +1,170 @@
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=22D3EE](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=22D3EE)"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=22D3EE" width="100%">
 
-\<br>
+<br>
 
-\<pre>
-M U S K A N &#x20;
-────────────────────────────────────────────
-SOFTWARE DEVELOPER  /  CSE UNDERGRADUATE
-\</pre>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=MUSKAN.CHAUHAN;SOFTWARE+DEVELOPER;ENGINEERING+IDEAS+INTO+REALITY" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Engineering+ideas+into+reality.;Learning+to+build+better+systems.;Problem+Solving+%7C+Development+%7C+AI](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=400\&size=14\&duration=3500\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=550\&lines=Engineering+ideas+into+reality.;Learning+to+build+better+systems.;Problem+Solving+%7C+Development+%7C+AI)"/>
+<br>
 
-\<br>
+**COMPUTER SCIENCE ENGINEERING · SOFTWARE DEVELOPMENT**
 
-[GitHub](https://github.com/MUSKAN-OFFICIAL61)   /   [LinkedIn](https://www.linkedin.com/in/muskan-chauhan-cse/)
+`C++` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT` &nbsp; `DSA` &nbsp; `AI`
 
-\</div>
+<br>
+
+</div>
 
 ---
 
-### `01` — SYSTEM.INFO
+<table>
+<tr>
+<td width="60%" valign="top">
 
-```yaml
-name: Muskan 
-role: Computer Science Engineering Student
-location: India
+### 01 / PROFILE
 
-interests:
-  - Software Engineering
-  - Data Structures & Algorithms
-  - Full Stack Development
-  - Artificial Intelligence
+I'm Muskan Chauhan, a Computer Science Engineering student interested in software engineering, problem-solving and building meaningful technology.
 
-status: Building and Learning
-```
+I enjoy exploring how systems work, developing practical applications and turning technical concepts into real-world solutions.
 
-I am a Computer Science Engineering student interested in software development, problem-solving, and building practical technology.
+**My approach:** Strong fundamentals. Thoughtful engineering. Continuous improvement.
 
-My approach is simple: understand the fundamentals, experiment with ideas, and turn what I learn into working projects.
+</td>
+<td width="40%" valign="top">
 
----
+### SYSTEM STATUS
 
-### `02` — ENGINEERING.FOCUS
+| Parameter | Status |
+|:---|:---|
+| Programming | Active |
+| Problem Solving | Active |
+| Development | Building |
+| Artificial Intelligence | Exploring |
+| Engineering | Learning |
 
-| AREA                    | CURRENT DIRECTION                     |
-| :---------------------- | :------------------------------------ |
-| Programming             | C++ / Python / JavaScript             |
-| Problem Solving         | DSA / Competitive Programming         |
-| Development             | Frontend / Backend                    |
-| Artificial Intelligence | AI-powered applications               |
-| Engineering             | Project architecture & implementation |
+</td>
+</tr>
+</table>
 
 ---
 
-### `03` — PROJECT.DIRECTORY
+## 02 / ENGINEERING FOCUS
 
-**01 / DSA-CPP**
+<table>
+<tr>
+<td width="33%" valign="top">
 
-`ALGORITHMS` `DATA STRUCTURES` `C++`
+**01 — PROBLEM SOLVING**
 
-A growing collection of DSA implementations and problem-solving practice.
+C++  
+Data Structures  
+Algorithms  
+Competitive Programming
 
-[Repository →](https://github.com/MUSKAN-OFFICIAL61/DSA-Cpp)
+</td>
+<td width="33%" valign="top">
+
+**02 — DEVELOPMENT**
+
+JavaScript  
+HTML & CSS  
+Frontend  
+Backend Development
+
+</td>
+<td width="33%" valign="top">
+
+**03 — EXPLORATION**
+
+Python  
+Artificial Intelligence  
+Automation  
+Intelligent Systems
+
+</td>
+</tr>
+</table>
 
 ---
 
-**02 / MUSKORA PROTOCOL**
+## 03 / SELECTED PROJECTS
 
-`INDEPENDENT PROJECT` `TECHNOLOGY`
+<table>
+<tr>
+<td width="33%" valign="top">
 
-An independent technology project exploring software development and implementation.
+### DSA.CPP
 
-[Repository →](https://github.com/MUSKAN-OFFICIAL61/Muskora-Protocol)
+`PROBLEM SOLVING`
+
+A structured journey through data structures, algorithms and programming challenges.
+
+**Focus**
+- C++ Fundamentals
+- Data Structures
+- Algorithms
+- LeetCode
+
+</td>
+<td width="33%" valign="top">
+
+### MUSKORA.PROTOCOL
+
+`INDEPENDENT PROJECT`
+
+An independent technology initiative focused on building and experimenting with software concepts.
+
+**Focus**
+- Technology
+- Development
+- Experimentation
+- Implementation
+
+</td>
+<td width="33%" valign="top">
+
+### VIHAAN
+
+`AI / FULL STACK`
+
+An AI-powered career intelligence platform designed to evaluate skills and career readiness.
+
+**Focus**
+- AI Agents
+- Profile Analysis
+- Career Intelligence
+- Opportunity Matching
+
+</td>
+</tr>
+</table>
 
 ---
 
-**03 / VIHAAN**
+## 04 / TECHNOLOGY STACK
 
-`ARTIFICIAL INTELLIGENCE` `FULL STACK`
+**LANGUAGES**
 
-An AI-powered career intelligence and readiness platform designed to analyze profiles, evaluate skills, and connect users with relevant opportunities.
-
-[Repository →](https://github.com/MUSKAN-OFFICIAL61/PROJECT_VIHAANX)
-
----
-
-### `04` — TECHNOLOGY.STACK
-
-**PROGRAMMING**
-
-\<img src="[https://skillicons.dev/icons?i=cpp,python,js&theme=dark](https://skillicons.dev/icons?i=cpp,python,js\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark">
 
 **DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs,express\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark">
 
 **TOOLS**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark">
 
 ---
 
-### `05` — CURRENT.OPERATIONS
+## 05 / CURRENT OPERATIONS
 
-```text
-[ ACTIVE ]   Strengthening DSA fundamentals
-[ ACTIVE ]   Building Full Stack projects
-[ ACTIVE ]   Practicing C++ problem solving
-[ EXPLORING] AI and intelligent applications
-[ BUILDING ] Independent engineering projects
-```
 
----
-
-### `06` — GITHUB.PERFORMANCE
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE\&icon_color=22D3EE\&text_color=C9D1D9)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9)"/>
-
-\<br/>\<br/>
-
-\<img width="85%" src="[https://github-readme-activity-graph.vercel.app/graph?username=MUSKAN-OFFICIAL61&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=MUSKAN-OFFICIAL61\&bg_color=0D1117\&color=22D3EE\&line=22D3EE\&point=FFFFFF\&area=true\&hide_border=true)"/>
-
-\</div>
-
----
-
-\<div align="center">
-
-\<pre>
-BUILD WITH PURPOSE.
-LEARN WITH CURIOSITY.
-ENGINEER WITH PRECISION.
-\</pre>
-
-\<sub>Muskan Chauhan · GitHub Profile\</sub>
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=22D3EE](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=22D3EE)"/>
-
-\</div>
+01  Strengthening problem-solving fundamentals
+02  Practicing Data Structures & Algorithms
+03  Building Full Stack applications
+04  Exploring AI-powered technologies
+05  Developing independent engineering projects
 
 
