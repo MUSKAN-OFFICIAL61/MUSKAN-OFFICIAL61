@@ -24,7 +24,7 @@
 
 ### 01 / PROFILE
 
-I'm Muskan Chauhan, a Computer Science Engineering student interested in software engineering, problem-solving and building meaningful technology.
+I'm Muskan , a Computer Science Engineering student interested in software engineering, problem-solving and building meaningful technology.
 
 I enjoy exploring how systems work, developing practical applications and turning technical concepts into real-world solutions.
 
@@ -167,4 +167,79 @@ An AI-powered career intelligence platform designed to evaluate skills and caree
 04  Exploring AI-powered technologies
 05  Developing independent engineering projects
 
+---
 
+## 07 / LEARNING & DEVELOPMENT
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### CURRENTLY LEARNING
+
+- Advanced C++ and STL
+- Data Structures & Algorithms
+- JavaScript and React
+- Backend Development
+- Python for Data Analysis
+- AI Integration and APIs
+
+</td>
+<td width="50%" valign="top">
+
+### AREAS OF INTEREST
+
+- Software Engineering
+- Artificial Intelligence
+- System Design
+- Competitive Programming
+- Open Source Development
+- Engineering Research
+
+</td>
+</tr>
+</table>
+
+---
+
+## 08 / PROBLEM SOLVING
+
+<div align="center">
+
+**Turning complex problems into structured solutions.**
+
+| PLATFORM | FOCUS |
+|:---|:---|
+| LeetCode | Algorithmic Problem Solving |
+| CodeChef | Competitive Programming |
+| GitHub | Consistent Development |
+
+</div>
+
+---
+
+## 09 / BEYOND THE CODE
+
+I believe good engineering comes from curiosity, discipline, creativity and the willingness to keep questioning how things work.
+
+Beyond programming, I enjoy exploring UI/UX design, creative ideas and new technologies.
+
+---
+
+## 10 / CONNECT
+
+<div align="center">
+
+**OPEN TO LEARNING, COLLABORATION & ENGINEERING OPPORTUNITIES**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MUSKAN-OFFICIAL61)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/muskan-chauhan-cse/)
+
+<br>
+
+*Every project is an opportunity to think better, build better and become better.*
+
+**MUSKAN CHAUHAN**
+
+</div>
