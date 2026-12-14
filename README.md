@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Muskan
+<h1>MUSKAN</h1>
 
 </div>
 
@@ -46,18 +46,58 @@ Building projects, solving problems and continuously learning.
 
 </div>
 
-### Projects
+<h2 align="center">Projects</h2>
 
-| Project | Description | Technology |
-|:---|:---|:---|
-| **MUSKORA** | Interactive mystery investigation game | HTML · CSS · JS |
-| **SKILLORA** | AI-powered career intelligence platform | Node.js · AI |
-| **DebtLens AI** | Financial intelligence dashboard | Python · AI |
-| **DSA-Cpp** | Data structures & algorithms | C++ |
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### ◈ MUSKORA
+A terminal-based mystery investigation game with an interactive storyline, hidden records and multiple stages.
+
+HTML  CSS  JavaScript
+
+[View Repository →](https://github.com/MUSKAN-OFFICIAL61)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SKILLORA
+AI-powered career intelligence platform that evaluates skills, analyzes profiles and suggests career roadmaps.
+
+JavaScript  Node.js  AI
+
+[View Repository →](https://github.com/MUSKAN-OFFICIAL61)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ◈ DebtLens AI
+A financial intelligence dashboard designed to make financial data easier to understand.
+
+Python UI/UX AI
+
+[View Repository →](https://github.com/MUSKAN-OFFICIAL61)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ DSA-Cpp
+My problem-solving journey through Data Structures and Algorithms using C++.
+
+ C++ DSA Problem Solving
+
+[View Repository →](https://github.com/MUSKAN-OFFICIAL61)
+
+</td>
+</tr>
+</table>
 ### Currently Learning
 
-`DSA` · `Full Stack Development` · `Python` · `AI`
+DSA · Full Stack Development · Python · AI
 
 ### Connect
 
