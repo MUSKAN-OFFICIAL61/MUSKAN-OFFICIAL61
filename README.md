@@ -1,87 +1,74 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%"/>
 
-<br/>
+<img width="100%" src="assets/hero.svg"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Developer+%7C+Problem+Solver;Turning+Ideas+Into+Reality" />
+**Computer Science Engineering Student | Developer | Problem Solver**
+
+Building projects, exploring technologies and learning something new every day.
+
+[GitHub](https://github.com/MUSKAN-OFFICIAL61) • [LinkedIn](https://www.linkedin.com/in/muskan-chauhan-cse/)
 
 </div>
-<!-- ================================= -->
-<!-- PART 02 : GITHUB ACTIVITY DASHBOARD -->
-<!-- ================================= -->
+
+---
+
+### About
+
+- 🎓 Computer Science Engineering Student
+- 💻 Practicing DSA in C++
+- 🌐 Learning Full Stack Development
+- 🤖 Exploring AI and Python
+- 🎨 Interested in UI/UX Design
+
+### Tech Stack
 
 <div align="center">
 
-<br/>
-
-<h2>◈ ENGINEERING STATISTICS</h2>
-
-<p>
-  <i>Tracking consistency. Measuring progress. Building every day.</i>
-</p>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MUSKAN-OFFICIAL61&bg_color=080D0A&color=00E5A0&line=00E5A0&point=FFFFFF&area=true&area_color=153D2C&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,git,github,figma,vscode&theme=dark"/>
 
 </div>
 
-<!-- GITHUB STATS -->
+### GitHub Statistics
 
 <div align="center">
 
-<table>
-<tr>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61&show_icons=true&theme=transparent&hide_border=true&title_color=00E5A0&icon_color=00E5A0&text_color=FFFFFF"/>
 
-<td align="center" width="50%">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61&show_icons=true&hide_border=true&bg_color=080D0A&title_color=00E5A0&icon_color=00E5A0&text_color=FFFFFF&include_all_commits=true"/>
-
-</td>
-
-<td align="center" width="50%">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61&layout=donut&hide_border=true&bg_color=080D0A&title_color=00E5A0&text_color=FFFFFF&langs_count=6"/>
-
-</td>
-
-</tr>
-</table>
-
-</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61&layout=compact&theme=transparent&hide_border=true&title_color=00E5A0&text_color=FFFFFF"/>
 
 <br/>
 
-<!-- STREAK -->
-
-<div align="center">
-
-<h3>◈ CONSISTENCY TRACKER</h3>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=MUSKAN-OFFICIAL61&hide_border=true&background=080D0A&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=MUSKAN-OFFICIAL61&theme=transparent&hide_border=true&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0"/>
 
 </div>
 
-<br/>
+### Featured Projects
 
-<!-- TROPHIES -->
+| Project | Description | Tech |
+|---|---|---|
+| MUSKORA | Interactive mystery investigation game | HTML, CSS, JS |
+| SKILLORA | AI-powered career intelligence platform | Node.js, AI |
+| DebtLens AI | Financial intelligence dashboard | Python, AI |
+| DSA-Cpp | Data structures and algorithms | C++ |
+
+### Currently Learning
+
+`Data Structures` `Full Stack Development` `Python` `AI Integration`
+
+### Connect
 
 <div align="center">
 
-<h3>◈ GITHUB ACHIEVEMENTS</h3>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/MUSKAN-OFFICIAL61)
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=MUSKAN-OFFICIAL61&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muskan-chauhan-cse/)
 
 </div>
 
-<br/>
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-00E5A0?style=for-the-badge&labelColor=080D0A"/>
+*Learning. Building. Improving.*
 
 </div>
-
-<!-- END PART 02 -->
