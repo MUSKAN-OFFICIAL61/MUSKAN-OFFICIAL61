@@ -53,9 +53,9 @@ Building projects, solving problems and continuously learning.
 <td width="50%" valign="top">
 
 ### ◈ MUSKORA
-A terminal-based mystery investigation game with an interactive storyline, hidden records and multiple stages.
+Interactive mystery investigation game.
 
-HTML  CSS  JavaScript
+`HTML` `CSS` `JavaScript`
 
 [View Repository →](https://github.com/MUSKAN-OFFICIAL61)
 
@@ -63,9 +63,9 @@ HTML  CSS  JavaScript
 <td width="50%" valign="top">
 
 ### ◈ SKILLORA
-AI-powered career intelligence platform that evaluates skills, analyzes profiles and suggests career roadmaps.
+AI-powered career intelligence platform.
 
-JavaScript  Node.js  AI
+`JavaScript` `Node.js` `AI`
 
 [View Repository →](https://github.com/MUSKAN-OFFICIAL61)
 
@@ -76,9 +76,9 @@ JavaScript  Node.js  AI
 <td width="50%" valign="top">
 
 ### ◈ DebtLens AI
-A financial intelligence dashboard designed to make financial data easier to understand.
+AI-powered financial intelligence dashboard.
 
-Python UI/UX AI
+`Python` `UI/UX` `AI`
 
 [View Repository →](https://github.com/MUSKAN-OFFICIAL61)
 
@@ -86,9 +86,9 @@ Python UI/UX AI
 <td width="50%" valign="top">
 
 ### ◈ DSA-Cpp
-My problem-solving journey through Data Structures and Algorithms using C++.
+Data structures and algorithms in C++.
 
- C++ DSA Problem Solving
+`C++` `DSA`
 
 [View Repository →](https://github.com/MUSKAN-OFFICIAL61)
 
