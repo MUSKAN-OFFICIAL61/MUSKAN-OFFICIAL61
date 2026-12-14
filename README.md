@@ -1,12 +1,16 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg"/>
+<div align="center">
 
-**Computer Science Engineering Student | Developer | Problem Solver**
+# Muskan
 
-Building projects, exploring technologies and learning something new every day.
+</div>
 
-[GitHub](https://github.com/MUSKAN-OFFICIAL61) • [LinkedIn](https://www.linkedin.com/in/muskan-chauhan-cse/)
+**Computer Science Engineering Student | Developer**
+
+Building projects, solving problems and continuously learning.
+
+[GitHub](https://github.com/MUSKAN-OFFICIAL61) · [LinkedIn](https://www.linkedin.com/in/muskan-chauhan-cse/)
 
 </div>
 
@@ -15,60 +19,55 @@ Building projects, exploring technologies and learning something new every day.
 ### About
 
 - 🎓 Computer Science Engineering Student
-- 💻 Practicing DSA in C++
-- 🌐 Learning Full Stack Development
-- 🤖 Exploring AI and Python
-- 🎨 Interested in UI/UX Design
+- 💻 C++ · DSA · Problem Solving
+- 🌐 Frontend & Full Stack Development
+- 🤖 Python · AI Integration
+- 🎨 UI/UX Design
 
 ### Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,git,github,figma,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,git,github,figma,vscode&theme=dark" height="35"/>
 
 </div>
 
-### GitHub Statistics
+### GitHub Overview
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61&show_icons=true&theme=transparent&hide_border=true&title_color=00E5A0&icon_color=00E5A0&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MUSKAN-OFFICIAL61&show_icons=true&hide_border=true&bg_color=00000000&title_color=00C78A&icon_color=00C78A&text_color=FFFFFF&hide_title=true" height="125"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61&layout=compact&theme=transparent&hide_border=true&title_color=00E5A0&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUSKAN-OFFICIAL61&layout=compact&hide_border=true&bg_color=00000000&title_color=00C78A&text_color=FFFFFF" height="125"/>
 
 <br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=MUSKAN-OFFICIAL61&theme=transparent&hide_border=true&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0"/>
+<img src="https://streak-stats.demolab.com?user=MUSKAN-OFFICIAL61&hide_border=true&background=00000000&ring=00C78A&fire=00C78A&currStreakLabel=00C78A&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" height="125"/>
 
 </div>
 
-### Featured Projects
+### Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| MUSKORA | Interactive mystery investigation game | HTML, CSS, JS |
-| SKILLORA | AI-powered career intelligence platform | Node.js, AI |
-| DebtLens AI | Financial intelligence dashboard | Python, AI |
-| DSA-Cpp | Data structures and algorithms | C++ |
+| Project | Description | Technology |
+|:---|:---|:---|
+| **MUSKORA** | Interactive mystery investigation game | HTML · CSS · JS |
+| **SKILLORA** | AI-powered career intelligence platform | Node.js · AI |
+| **DebtLens AI** | Financial intelligence dashboard | Python · AI |
+| **DSA-Cpp** | Data structures & algorithms | C++ |
 
 ### Currently Learning
 
-`Data Structures` `Full Stack Development` `Python` `AI Integration`
+`DSA` · `Full Stack Development` · `Python` · `AI`
 
 ### Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/MUSKAN-OFFICIAL61)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/MUSKAN-OFFICIAL61)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muskan-chauhan-cse/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muskan-chauhan-cse/)
+<br/>
 
-</div>
-
----
-
-<div align="center">
-
-*Learning. Building. Improving.*
+*Learning · Building · Improving*
 
 </div>
